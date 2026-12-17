@@ -40,7 +40,7 @@ Gosto de aprender colocando a mão na massa, entendendo como as coisas funcionam
 <tr>
 <td align="center" width="25%"><b>Front-end</b><br><br><img src="https://skillicons.dev/icons?i=html,css,js" height="40"/></td>
 <td align="center" width="25%"><b>Back-end</b><br><br><img src="https://skillicons.dev/icons?i=cs,python,dotnet" height="40"/></td>
-<td align="center" width="25%"><b>Database</b><br><br><img src="https://skillicons.dev/icons?i=mysql" height="40"/> <img src="https://img.shields.io/badge/SQL%20Server-111111?style=for-the-badge&logo=microsoftsqlserver&logoColor=FF2D95" height="40"/></td>
+<td align="center" width="25%"><b>Database</b><br><br><img src="https://skillicons.dev/icons?i=mysql" height="40"/></td>
 <td align="center" width="25%"><b>Tools</b><br><br><img src="https://skillicons.dev/icons?i=git,github,vscode,arduino" height="40"/></td>
 </tr>
 </table>
